@@ -1,5 +1,7 @@
 # Supplementary Material: Cyber-Induced Safety Risk Assessment
 
+[![DOI](https://zenodo.org/badge/DOI/YOUR-DOI.svg)](https://doi.org/10.5281/zenodo.25634423)  
+
 ## 1. Overview
 
 This repository contains the supplementary material accompanying a systematic literature review (SLR) investigating risk assessment methods and complementary techniques for analysing cyber-induced safety risks in Safety Instrumented Systems (SIS) and related industrial control environments.
